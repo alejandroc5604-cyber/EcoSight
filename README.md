@@ -28,3 +28,16 @@ webpages/
 3. Create rough hand-drawn sketches of each section.
 4. Define the information displayed on each page.
 
+## Python
+### Install Python
+tutorial: https://realpython.com/installing-python/ 
+### Build Python environment
+This will let python use both FastAPI and uvicorn modules (run at root of this project!)
+
+tutorial: https://www.w3schools.com/python/python_virtualenv.asp
+~~~
+python3 -m venv .venv 
+.venv/bin/pip install -r api/requirements.txt
+.venv/bin/python api/main.py
+~~~
+

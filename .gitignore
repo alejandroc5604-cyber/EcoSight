@@ -1,0 +1,5 @@
+# This file includes all files which are going to be ignored when the code is uploaded to github.
+# For example, anybody can build a .venv file, so no need to upload it
+/.vscode
+/.venv
+__pycache__/
