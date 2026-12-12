@@ -1,1 +1,8 @@
 /* This file will contain styling for all files across al pages. This includes fonts, colors, headers, footers, etc*/
+
+:root {
+    --color-main: #FFFFFF;
+    --color-secondary: #FFFFFF;
+    --font-paragraph: "Inter", system-ui, -apple-system, sans-serif;
+    --font-title: "Inter", system-ui, -apple-system, sans-serif;
+}
